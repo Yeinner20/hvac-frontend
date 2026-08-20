@@ -1,16 +1,33 @@
-# React + Vite
+# HVAC Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interfaz web del sistema de gestión de mantenimientos HVAC (login, dashboard, gestión de clientes, equipos, técnicos y cotizaciones). Consume la API documentada en [hvac-backend](https://github.com/Yeinner20/hvac-backend).
 
-Currently, two official plugins are available:
+## Tecnologías
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React
+- Vite
+- [pendiente: librería de estilos/UI cuando se defina]
+- [pendiente: manejo de estado global cuando se defina]
 
-## React Compiler
+## Instalación
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+\`\`\`bash
+git clone https://github.com/Yeinner20/hvac-frontend.git
+cd hvac-frontend
+npm install
+npm run dev
+\`\`\`
 
-## Expanding the ESLint configuration
+## Variables de entorno
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Variable     | Descripción                                      |
+| ------------ | ------------------------------------------------ |
+| VITE_API_URL | URL base del backend (ej. http://localhost:4000) |
+
+## Backend relacionado
+
+Este frontend consume la API de [hvac-backend](https://github.com/Yeinner20/hvac-backend). Para que la app funcione completamente, ambos repos deben estar corriendo.
+
+## Estado del proyecto
+
+🚧 En desarrollo — Sprint 0 completado (configuración inicial)
